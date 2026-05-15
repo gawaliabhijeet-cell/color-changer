@@ -35,4 +35,4 @@ buttons.forEach(function (button) {
 
 # Output
 
-[ckick here](output.png)
+[click here](output.png)
